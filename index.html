@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNPDRNKVIRTUAL.MY — Coming Soon</title>
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Space+Mono&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100svh;display:flex;flex-direction:column;overflow-x:hidden;color:#f1f2f3;background:linear-gradient(90deg,#050506,#1b1d1f 30%,#3a3d40 70%,#101112) fixed;font:12px "Space Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+body::before{content:"";position:fixed;inset:0;background:url(images/bg.webp) center/cover;filter:invert(1) grayscale(1);opacity:.08;pointer-events:none}
+a{color:inherit;text-decoration:none}
+header{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px clamp(16px,4vw,56px)}
+.logo{font:900 18px/1 Archivo,Arial,sans-serif;letter-spacing:0}
+nav{display:flex;gap:22px}nav a{padding:6px 0;border-bottom:2px solid transparent}nav a:hover{border-color:currentColor}
+main{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px}
+.sun{position:relative;width:min(90vw,600px,76svh);aspect-ratio:1360/1002;animation:float 6s ease-in-out infinite alternate}
+.sun::before{content:"";position:absolute;inset:14%;border-radius:50%;background:conic-gradient(#9fd4ff,#e4dcff,#c4fbf4,#fff,#9fd4ff);filter:blur(70px);animation:aura 5s ease-in-out infinite alternate}
+.sun svg{position:relative;display:block;width:100%;height:100%;overflow:visible;transition:transform .8s cubic-bezier(.22,1,.36,1);filter:drop-shadow(0 0 18px rgba(190,230,255,.65))}
+.gem{animation:facet 3s ease-in-out infinite alternate}
+.sweep{animation:sweep 4.5s ease-in-out infinite}
+.star{opacity:0;animation:twinkle 3.4s ease-in-out infinite}
+@keyframes float{from{translate:0 8px}to{translate:0 -10px}}
+@keyframes aura{from{opacity:.22}to{opacity:.5}}
+@keyframes facet{from{opacity:.35}to{opacity:1}}
+@keyframes sweep{0%{transform:translateX(0) skewX(-20deg)}70%,100%{transform:translateX(2500px) skewX(-20deg)}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(0) rotate(0)}45%{opacity:1;transform:scale(1) rotate(45deg)}70%{opacity:0;transform:scale(.2) rotate(90deg)}}
+h1{font:700 clamp(46px,9vw,92px)/1.1 UnifrakturCook,"Old English Text MT",serif;text-transform:none;letter-spacing:0;animation:glow 3.5s ease-in-out infinite alternate}
+p{margin-top:8px;color:#9aa0a5}
+footer{position:relative;text-align:center;padding:16px;color:#9aa0a5;font-size:10px}
+#fade{position:fixed;inset:0;z-index:9;background:#0b0c0d;pointer-events:none;opacity:0;animation:in 1.3s ease backwards}
+.out #fade{opacity:1;transition:opacity .7s ease}
+@keyframes in{from{opacity:1}}
+@keyframes glow{to{text-shadow:0 0 28px rgba(255,255,255,.55)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="fade"></div>
+<header>
+  <a class="logo" href="https://snpdrnkvirtual.online">SNPDRNK<br>VIRTUAL<br>COLLECTIVE®</a>
+  <nav>
+    <a href="https://snpdrnkvirtual.online">Home</a>
+    <a href="https://about.snpdrnkvirtual.online">About</a>
+    <a href="https://partners.snpdrnkvirtual.online">Partners</a>
+    <a href="https://join.snpdrnkvirtual.online">Join Us</a>
+  </nav>
+</header>
+<main>
+  <div class="sun"><svg viewBox="-40 -40 1360 1002" role="img" aria-label="Diamond crescent and star logo">
+  <defs>
+    <g id="shape"><path d="M720 90A455 455 0 1 0 720 832A405 405 0 1 1 720 90Z"/><polygon points="911,84 944,313 1075,121 1006,342 1206,226 1047,395 1278,377 1062,461 1278,545 1047,527 1206,696 1006,580 1075,801 944,609 911,838 877,609 747,801 816,580 616,696 773,527 542,545 759,461 543,377 775,395 616,226 816,342 747,121 877,313"/></g>
+    <clipPath id="cut"><path d="M720 90A455 455 0 1 0 720 832A405 405 0 1 1 720 90Z"/><polygon points="911,84 944,313 1075,121 1006,342 1206,226 1047,395 1278,377 1062,461 1278,545 1047,527 1206,696 1006,580 1075,801 944,609 911,838 877,609 747,801 816,580 616,696 773,527 542,545 759,461 543,377 775,395 616,226 816,342 747,121 877,313"/></clipPath>
+    <linearGradient id="light"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <use href="#shape" fill="#cfe8ff" stroke="#fff" stroke-width="9"/>
+  <g clip-path="url(#cut)">
+    <g id="gems"></g>
+    <rect class="sweep" x="-700" y="-300" width="280" height="1600" fill="url(#light)"/>
+  </g>
+  <g id="stars"></g>
+</svg></div>
+  <h1>Coming Soon</h1>
+  <p>SNPDRNKVIRTUAL.MY</p>
+</main>
+<footer>© 2022–2027 SNPDRNK Virtual Collective®</footer>
+<script>
+// Diamond facets and sparkles
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const NS="http://www.w3.org/2000/svg",add=(box,tag,attrs)=>{const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);box.append(n);return n;};
+const colors=["#ffffff","#e8f7ff","#bfe3ff","#8fc4f2","#d9d4ff","#c4fbf4","#ffe9f6","#7ea6d8"];
+const radii=[0,90,190,290,390,490,590,700,820],N=28;
+const grid=radii.map((r,i)=>[...Array(N)].map((_,j)=>{
+  const a=(j+(i%2)/2)*2*Math.PI/N+(Math.random()-.5)*.1,d=r+(i?(Math.random()-.5)*60:0);
+  return [640+d*Math.cos(a),461+d*Math.sin(a)];}));
+const gems=document.getElementById("gems");
+for(let i=0;i<radii.length-1;i++)for(let j=0;j<N;j++){
+  const A=grid[i][j],B=grid[i][(j+1)%N],C=grid[i+1][j],D=grid[i+1][(j+1)%N];
+  (i%2?[[A,C,D],[A,D,B]]:[[A,C,B],[B,C,D]]).forEach(t=>add(gems,"polygon",{class:"gem",points:t.join(" "),
+    fill:colors[Math.random()*colors.length|0],stroke:"#fff","stroke-width":2,"stroke-opacity":.55,
+    style:`animation-delay:${-Math.random()*4}s;animation-duration:${2+Math.random()*3}s`}));
+}
+[[455,20],[100,230],[20,480],[220,800],[720,90],[911,100],[1190,230],[1265,380],[1195,690],[911,825],[560,380],[960,430]].forEach(([x,y],i)=>{
+  const g=add(document.getElementById("stars"),"g",{transform:`translate(${x} ${y})`});
+  add(g,"path",{class:"star",fill:"#fff",d:"M0-70Q5-5 70 0Q5 5 0 70Q-5 5-70 0Q-5-5 0-70Z",style:`animation-delay:${(i*.7%3.4).toFixed(1)}s`});
+});
+
+// The logo leans gently toward the cursor
+const logo=document.querySelector(".sun svg");
+if(!still)addEventListener("pointermove",e=>{
+  logo.style.transform=`perspective(900px) rotateY(${(e.clientX/innerWidth-.5)*24}deg) rotateX(${(.5-e.clientY/innerHeight)*18}deg)`;
+});
+
+// Fade out before leaving
+addEventListener("click",e=>{
+  const a=e.target.closest("a[href]");
+  if(!a||e.button||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();document.documentElement.classList.add("out");
+  setTimeout(()=>location.href=a.href,700);
+});
+addEventListener("pageshow",()=>document.documentElement.classList.remove("out"));
+</script>
+</body>
+</html>
